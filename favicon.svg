@@ -1,0 +1,38 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Glow nhẹ để icon nổi bật (có thể tắt nếu muốn phẳng hoàn toàn) -->
+  <circle cx="32" cy="32" r="26" fill="url(#glow)" opacity="0.35"/>
+
+  <!-- Chữ C tối giản, không đụng vào X -->
+  <path d="M28 20
+           A12 12 0 1 0 28 44"
+        stroke="url(#gradC)" stroke-width="4" stroke-linecap="round" fill="none"/>
+
+  <!-- Chữ X tách riêng -->
+  <path d="M36 24L48 40M48 24L36 40"
+        stroke="url(#gradX)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Node gọn (2 node thay vì 4 để tránh rối) -->
+  <circle cx="24" cy="22" r="3" fill="#38BDF8"/>
+  <circle cx="50" cy="42" r="3" fill="#A855F7"/>
+
+  <defs>
+    <radialGradient id="glow" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(32 32) rotate(90) scale(30)">
+      <stop stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="gradC" x1="16" y1="32" x2="40" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+
+    <linearGradient id="gradX" x1="36" y1="24" x2="48" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+</svg>
